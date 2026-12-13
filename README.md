@@ -1,16 +1,34 @@
-## Hi there 👋
+# Karim Shaalan
 
-<!--
-**karimshaalan125/karimshaalan125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | Abu Dhabi, UAE**
 
-Here are some ideas to get you started:
+Turning data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I hold a Bachelor of Law and am transitioning into data analytics. My goal is to build practical analytical skills and support evidence-based business decisions.
+
+## Learning Roadmap
+
+| Tool | Focus | Status |
+| --- | --- | --- |
+| Microsoft Excel | Data preparation and analysis | Planned |
+| SQL | Querying and relational databases | Planned |
+| Python | Data analysis and automation | Planned |
+| Power BI | Reporting and dashboards | Planned |
+| Tableau | Data visualization | Planned |
+
+## Projects
+
+Practical projects will be added as my training progresses. Each project will document its business question, data, methodology, findings and limitations.
+
+## Education
+
+- Bachelor of Law
+- Professional Data Analyst Diploma — planned
+
+---
+
+*My Data Analyst 2027 — building skills through practice.*
